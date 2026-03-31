@@ -1,0 +1,1 @@
+[{"values":["http://10.150.48.60/innoe-web"],"name":"Base.URL"},{"values":["3.12.10"],"name":"Python"},{"values":["Windows-10-10.0.19045-SP0"],"name":"Platform"},{"values":["chromium"],"name":"Browser"},{"values":["False"],"name":"Headless"},{"values":["0.7.2"],"name":"Playwright"},{"values":["9.0.2"],"name":"Pytest"}]

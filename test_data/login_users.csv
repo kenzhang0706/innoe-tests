@@ -1,0 +1,6 @@
+username,password,role,expected_result
+admin,4pxiSk^Gq39_IJnEs+G_5ILJ,管理员,success
+chTest1,I6TuBzO#kQyehFlg,普通用户,success
+hyTest1,I6TuBzO#kQyehFlg,普通用户,success
+admin,wrong_password,管理员,fail
+,,空账号,fail

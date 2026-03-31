@@ -1,0 +1,28 @@
+[
+  {
+    "name": "元素定位失败",
+    "matchedStatuses": [
+      "broken"
+    ],
+    "messageRegex": ".*TimeoutError.*"
+  },
+  {
+    "name": "断言失败",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "messageRegex": ".*AssertionError.*|.*AssertionError.*"
+  },
+  {
+    "name": "测试缺陷",
+    "matchedStatuses": [
+      "failed"
+    ]
+  },
+  {
+    "name": "基础设施问题",
+    "matchedStatuses": [
+      "broken"
+    ]
+  }
+]
